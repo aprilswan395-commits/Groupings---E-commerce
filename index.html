@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Home | Sora Market
+  </title>
+  <meta content="Shop fresh market essentials at Sora Market." name="description"/>
+  <link href="styles/home.css" rel="stylesheet"/>
+  <link href="styles/shop-pages.css" rel="stylesheet"/>
+ </head>
+ <body data-page="home">
+  <svg aria-hidden="true" height="0" style="position:absolute" width="0">
+   <defs>
+    <symbol id="search" viewbox="0 0 24 24">
+     <circle cx="11" cy="11" r="7">
+     </circle>
+     <path d="m20 20-3.5-3.5">
+     </path>
+    </symbol>
+    <symbol id="user" viewbox="0 0 24 24">
+     <circle cx="12" cy="8" r="4">
+     </circle>
+     <path d="M4 21c0-4 4-6 8-6s8 2 8 6">
+     </path>
+    </symbol>
+    <symbol id="cart" viewbox="0 0 24 24">
+     <circle cx="9" cy="20" r="1.5">
+     </circle>
+     <circle cx="18" cy="20" r="1.5">
+     </circle>
+     <path d="M2 3h3l2.5 12h11L21 7H6">
+     </path>
+    </symbol>
+    <symbol id="menu" viewbox="0 0 24 24">
+     <path d="M3 6h18M3 12h18M3 18h18">
+     </path>
+    </symbol>
+    <symbol id="mail" viewbox="0 0 24 24">
+     <rect height="14" rx="2" width="18" x="3" y="5">
+     </rect>
+     <path d="m3 7 9 6 9-6">
+     </path>
+    </symbol>
+    <symbol id="lock" viewbox="0 0 24 24">
+     <rect height="10" rx="2" width="14" x="5" y="11">
+     </rect>
+     <path d="M8 11V8a4 4 0 0 1 8 0v3">
+     </path>
+    </symbol>
+   </defs>
+  </svg>
+  <header class="site-header">
+   <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+     <img alt="" src="images/logo.jpg"/>
+     <span>
+      SORA MARKET
+     </span>
+    </a>
+    <form class="search" id="site-search" role="search">
+     <svg class="icon">
+      <use href="#search">
+      </use>
+     </svg>
+     <input aria-label="Search products" id="search-input" placeholder="Search products..." type="search"/>
+    </form>
+    <nav class="main-nav" id="main-nav">
+     <a data-nav="home" href="index.html">
+      Home
+     </a>
+     <a data-nav="products" href="products.html">
+      Products
+     </a>
+     <a data-nav="about" href="about.html">
+      About
+     </a>
+    </nav>
+    <div class="header-actions">
+     <button class="btn" data-open-login="">
+      <svg class="icon">
+       <use href="#user">
+       </use>
+      </svg>
+      <span>
+       Login / Sign Up
+      </span>
+     </button>
+     <a aria-label="Open shopping cart" class="icon-btn cart-link" href="cart.html">
+      <svg class="icon">
+       <use href="#cart">
+       </use>
+      </svg>
+      <b hidden="" id="cart-count">
+       0
+      </b>
+     </a>
+     <button aria-expanded="false" aria-label="Toggle navigation" class="icon-btn" id="mobile-menu">
+      <svg class="icon">
+       <use href="#menu">
+       </use>
+      </svg>
+     </button>
+    </div>
+   </div>
+  </header>
+  <main>
+   <section class="hero">
+    <div class="wrap hero-content">
+     <h1>
+      Fresh From Market,
+      <br/>
+      Delivered To You
+     </h1>
+     <p>
+      Fresh, affordable and everyday market essentials.
+     </p>
+     <a class="btn hero-button" href="products.html">
+      Shop Now &rarr;
+     </a>
+    </div>
+   </section>
+   <section class="top-picks-section">
+    <div class="wrap">
+     <div class="section-heading">
+      <h2>
+       Top Picks
+      </h2>
+      <a href="products.html">
+       View All &rarr;
+      </a>
+     </div>
+     <div class="top-picks" id="top-picks">
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="wrap">
+    <div class="footer-grid">
+     <div>
+      <a class="brand" href="index.html">
+       <img alt="" src="images/logo.jpg"/>
+       <span>
+        SORA MARKET
+       </span>
+      </a>
+      <p>
+       Everyday market essentials, made easier to browse and buy.
+      </p>
+     </div>
+     <div>
+      <h3>
+       Quick Links
+      </h3>
+      <ul>
+       <li>
+        <a href="index.html">
+         Home
+        </a>
+       </li>
+       <li>
+        <a href="products.html">
+         Products
+        </a>
+       </li>
+       <li>
+        <a href="about.html">
+         About
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3>
+       Contact
+      </h3>
+      <ul>
+       <li>
+        Email:
+        <a href="mailto:SoraMarket@gmail.com">
+         SoraMarket@gmail.com
+        </a>
+       </li>
+       <li>
+        Phone:
+        <a href="tel:+639267442318">
+         0926 744 2318
+        </a>
+       </li>
+       <li>
+        Location: Tandang Sora, Quezon City, Metro Manila, Philippines
+       </li>
+      </ul>
+     </div>
+    </div>
+    <p class="copyright">
+     &copy; 2026 Sora Market. All rights reserved.
+    </p>
+   </div>
+  </footer>
+  <dialog id="login-dialog">
+   <button aria-label="Close login" class="icon-btn dialog-close" data-close-dialog="">
+    ✕
+   </button>
+   <div class="login-brand">
+    <span class="login-mark">
+     ✦
+    </span>
+    <span>
+     SORA MARKET
+    </span>
+   </div>
+   <h2 id="login-title" style="text-align:center;margin:0 0 5px">
+    Welcome back!
+   </h2>
+   <p id="login-subtitle" style="text-align:center;color:var(--muted);margin:0">
+    Sign in to continue shopping
+   </p>
+   <div class="login-tabs">
+    <button aria-selected="true" data-login-mode="login" type="button">
+     Login
+    </button>
+    <button aria-selected="false" data-login-mode="signup" type="button">
+     Sign Up
+    </button>
+   </div>
+   <form id="login-form">
+    <label class="login-field">
+     <span>
+      ✉
+     </span>
+     <input placeholder="Email address" required="" type="email"/>
+    </label>
+    <label class="login-field">
+     <span>
+      🔒
+     </span>
+     <input minlength="6" placeholder="Password (min. 6 characters)" required="" type="password"/>
+    </label>
+    <div class="login-options">
+     <label>
+      <input checked="" type="checkbox"/>
+      Remember me
+     </label>
+     <a href="#" id="forgot-password">
+      Forgot password?
+     </a>
+    </div>
+    <button class="btn" id="login-submit" style="width:100%;padding:12px" type="submit">
+     Login &rarr;
+    </button>
+   </form>
+   <div class="social-buttons">
+    <button data-social="" type="button">
+     Google
+    </button>
+    <button data-social="" type="button">
+     Facebook
+    </button>
+   </div>
+   <p class="cart-message" id="login-status" role="status">
+   </p>
+  </dialog>
+  <dialog id="cart-dialog">
+   <button aria-label="Close cart" class="icon-btn dialog-close" data-close-dialog="">
+    ✕
+   </button>
+   <h2 style="font-size:1.5rem;margin:0 0 12px">
+    Your Cart
+   </h2>
+   <div id="cart-items">
+   </div>
+  </dialog>
+  <script defer="" src="js/app.js">
+  </script>
+ </body>
+</html>
